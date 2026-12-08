@@ -8,3 +8,7 @@ Jihun Kim, Jae-eon Kang, Hyojun Choi, Yuri Kim, Juyoung Kim, Hackjin Kim, Jong-H
 {{<format bright-green>}}
 real-time Functional Imaging Neurofeedback (rtFIN) 2026/Oct, Geneva, Switzerland
 {{</format>}}
+
+
+![Image](https://bspl.korea.ac.kr/Board/Gallery/rtfin2026/rtFIN2026_KJH.png)
+
