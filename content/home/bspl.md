@@ -55,22 +55,9 @@ BSPL 연구실에서는 이러한 연구들에 관심있는 석사, 석-박통�
 
 
 
-{{<format crimson text-center>}}
-# Upcoming Conferences and Meetings
-{{</format>}}
 
-- [OHBM 2024, Seoul, Korea, June 23-27, 2024](https://www.humanbrainmapping.org/i4a/pages/index.cfm?pageid=4229)
-- [rtFIN 2024, Heidelberg, Germany, November 3 – 6, 2024](https://rtfin2024.org/)
-
-
-<br />
-
-![BSPL_news](//bspl.korea.ac.kr/image/bspl/main.png#center75)
-
-<br />
-
-<!-- ![BSPL logo](//bspl.korea.ac.kr/logo_bspl_ku_funders_19dec05.png#center25) -->
-<center> <img src='https://bspl.korea.ac.kr/logo_bspl_ku_funders_19dec05.png' width=300> <center>
+<!-- ![BSPL logo](//bspl.korea.ac.kr/logo_bspl_ku_funders_26dec09.png#center25) -->
+<center> <img src='https://bspl.korea.ac.kr/logo_bspl_ku_funders_26dec09.png' width=300> <center>
 
 <br />
 
