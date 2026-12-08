@@ -10,5 +10,5 @@ real-time Functional Imaging Neurofeedback (rtFIN) 2026/Oct, Geneva, Switzerland
 {{</format>}}
 
 
-![Image](https://bspl.korea.ac.kr/Board/Gallery/rtfin2026/rtFIN2026_KJH.png)
+![Image](//bspl.korea.ac.kr/Board/Gallery/rtfin2026/rtFIN2026_KJH.png)
 
