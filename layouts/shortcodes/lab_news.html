@@ -1,0 +1,12 @@
+{{- $news := (where site.RegularPages "Section" "news").ByDate.Reverse -}}                                                                                                                
+{{- $count := .Get "count" | default "20" -}}                                                                                                                                             
+{{- if ne (string $count) "all" -}}                                                                                                                                                       
+  {{- $news = first (int $count) $news -}}                                                                                                                                                
+{{- end -}}                                                                                                                                                                               
+<ul>                                                                                                                                                                                      
+{{- range $news }}                                                                                                                                                                        
+  <li>                                                                                                                                                                                    
+    <a href="{{ .RelPermalink }}">{{ .Title }} ({{ .Date.Format "Jan 2, 2006" }})</a>                                                                                                     
+  </li>                                                                                                                                                                                   
+{{- end }}                                                                                                                                                                                
+</ul>   
